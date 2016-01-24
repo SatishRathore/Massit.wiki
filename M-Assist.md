@@ -7,7 +7,4 @@ We are trying to create an application to post an add internally. which help use
 * Satish Team - Login Module / Main Page 
 * Wahab Team -  Master Module / Post an Add
 * Sameer Team - Performance level change
-* Hari Team - New Ideas
- 
-
-
+* Hari Team - New Ideas/Design (Logo, Theme)
