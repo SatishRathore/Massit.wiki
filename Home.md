@@ -1,0 +1,23 @@
+Welcome to the massit wiki!
+
+Mostly there will be 5 Module..
+
+1) Login/Registration Module
+   User Need to use Morningstar.com email id to register.
+   
+   REGISTRATION SCREEN FIELD 
+    An confirm will be sent to employee with confirmation link.
+   
+     EMAIL ID
+     PASS
+     CONFIRM-PASSWORD
+   
+  LOGIN PAGE SCREEN FIELD 
+    EMAILID
+    PASSS
+
+  FORGOT PASSWORD SCREEN FIELD 
+    EMAILD - 
+
+2)
+ 
