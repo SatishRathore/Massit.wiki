@@ -13,11 +13,13 @@ Mostly there will be 5 Module..
      CONFIRM-PASSWORD
    
   LOGIN PAGE SCREEN FIELD 
+
      EMAILID
      PASSS
 
   FORGOT PASSWORD SCREEN FIELD 
-     EMAILD
+
+      EMAILD
 
 2)
  
