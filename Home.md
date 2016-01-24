@@ -21,5 +21,5 @@ Mostly there will be 5 Module..
 
       EMAILD
 
-2)
+2) HOME/MAIN PAGE - This will be main screen of project this will basically show a search tool bar and show item category      wise
  
