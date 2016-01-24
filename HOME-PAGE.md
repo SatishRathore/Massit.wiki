@@ -1,5 +1,7 @@
-This will be main screen of project this will basically show a search tool bar and show item category wise
+This will be main screen of project this will basically show a search tool bar and group item category wise
 
+
+***
 
 
 Search Tool bar will have two dropdown
