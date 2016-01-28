@@ -1,6 +1,6 @@
 Welcome to the massit wiki!
 
-We are trying to create an application to post an add internally. which help user to post their requirement.
+We are trying to create an application to post classified add internally. which help user to post their requirement.
 
 * Naresh/Joel - Architecture verify
 * Subodh/Naresh/Vishal - Code review
