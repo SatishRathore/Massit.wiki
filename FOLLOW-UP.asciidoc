@@ -1,4 +1,5 @@
-. Database ?
-* Hosting ?
+* Database - Mongo/redis.
+* Hosting  - Internal server  - Naresh will raise helpstar ticket.
+
 . Make sure create account on git and share with me.
   Clone https://github.com/SatishRathore/massit.git
