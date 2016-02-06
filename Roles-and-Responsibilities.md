@@ -5,7 +5,7 @@ Please find the roles and responsibilities of each collaborator
 **Naresh** – Git Hub Setup Master/develop / Merge Pull request  
 **Subodh** - HTML Responsiveness /CSS / code review   
 **Arvin** – Architecture setup and code review  
-**Rshetty**/Vandana – Main Page  
+**Rshetty/Vandana** – Main Page  
 **Satish** – Login Module  
 **Joel** – Post an Add Page  
 **Sameer** – Server Setup   
