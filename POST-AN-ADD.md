@@ -6,5 +6,4 @@ POST AN ADD WILL HAVE BASIC INFO
 * DESCRIPTION
 
 
-
-
+![Post an Add](https://github.com/SatishRathore/massit/blob/master/workFlow/Post%20an%20Add.jpg)
